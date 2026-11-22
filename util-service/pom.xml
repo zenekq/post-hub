@@ -22,7 +22,7 @@
 		<hibernate.version>7.4.17.Final</hibernate.version>
 		<hibernate-validator.version>9.1.6.Final</hibernate-validator.version>
 		<tomcat.version>11.0.29</tomcat.version>
-		<spring-cloud.version>2026.0.0-RC2</spring-cloud.version>
+		<spring-cloud.version>2026.0.0</spring-cloud.version>
 	</properties>
 	<dependencyManagement>
 		<dependencies>
