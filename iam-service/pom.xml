@@ -97,7 +97,7 @@
 		<dependency>
 			<groupId>org.postgresql</groupId>
 			<artifactId>postgresql</artifactId>
-			<version>42.7.14</version>
+			<version>42.7.15</version>
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>
@@ -137,7 +137,7 @@
 		<dependency>
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-			<version>3.2.0</version>
+			<version>3.2.1</version>
 			<scope>compile</scope>
 		</dependency>
 
