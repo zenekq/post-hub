@@ -16,7 +16,7 @@
 
 	<properties>
 		<java.version>27</java.version>
-		<mapstruct.version>1.6.3</mapstruct.version>
+		<mapstruct.version>1.7.0</mapstruct.version>
 		<jjwt.version>0.13.0</jjwt.version>
 		<hibernate.version>7.4.18.Final</hibernate.version>
 		<hibernate-validator.version>9.1.6.Final</hibernate-validator.version>
